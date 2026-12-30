@@ -1,0 +1,57 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+wheels/
+
+# Testing, Linting & Type Checking
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+
+# neurofind Local Index, Caches & Downloaded Datasets
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.neurofind/
+nwb-cache/
+audit_report.json
+downloads/
+data/
+demo_dl/
+exports/
+models/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini

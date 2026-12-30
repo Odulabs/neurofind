@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="neurofind hero banner">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07091B" />
+      <stop offset="55%" stop-color="#11102C" />
+      <stop offset="100%" stop-color="#081C2B" />
+    </linearGradient>
+
+    <radialGradient id="glowPink" cx="18%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#FF2E93" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#FF2E93" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowMint" cx="82%" cy="35%" r="42%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowAmber" cx="48%" cy="88%" r="32%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E93" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#00F5D4" />
+    </linearGradient>
+
+    <linearGradient id="leftBrain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF4DA6" />
+      <stop offset="100%" stop-color="#9333EA" />
+    </linearGradient>
+
+    <linearGradient id="rightBrain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="52%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#FF4DA6" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#64748B" opacity="0.22" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="744" height="204" rx="24" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="8" y="8" width="744" height="204" rx="24" fill="url(#heroBg)" stroke="#293556" stroke-width="2" />
+
+  <g clip-path="url(#cardClip)">
+    <!-- Dot Grid & Ambient Glows -->
+    <rect x="8" y="8" width="744" height="204" fill="url(#dotGrid)" />
+    <rect x="8" y="8" width="744" height="204" fill="url(#glowPink)" />
+    <rect x="8" y="8" width="744" height="204" fill="url(#glowMint)" />
+    <rect x="8" y="8" width="744" height="204" fill="url(#glowAmber)" />
+
+    <!-- Subtle Background Neural Wave -->
+    <path
+      d="M 10 176 L 190 176 L 210 162 L 226 190 L 244 152 L 262 188 L 280 166 L 298 176 L 752 176"
+      fill="none"
+      stroke="#00F5D4"
+      stroke-width="1.6"
+      opacity="0.16"
+    />
+  </g>
+
+  <!-- Left Emblem: Vivid Brain + Lens -->
+  <circle cx="130" cy="110" r="60" fill="#090D21" fill-opacity="0.72" stroke="url(#ringGrad)" stroke-width="6" />
+
+  <!-- Lens Handle -->
+  <line x1="173" y1="153" x2="195" y2="175" stroke="url(#ringGrad)" stroke-width="11" stroke-linecap="round" />
+
+  <!-- Glass Shine -->
+  <path d="M 88 86 A 48 48 0 0 1 124 62" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.28" />
+
+  <!-- Left Brain Hemisphere -->
+  <path
+    d="M 126 71 C 102 68, 86 85, 88 109 C 90 127, 98 144, 115 148 C 122 150, 126 146, 126 140"
+    fill="none"
+    stroke="url(#leftBrain)"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+
+  <!-- Right Brain Hemisphere -->
+  <path
+    d="M 134 71 C 158 68, 174 85, 172 109 C 170 127, 162 144, 145 148 C 138 150, 134 146, 134 140"
+    fill="none"
+    stroke="url(#rightBrain)"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+
+  <!-- Synaptic Links -->
+  <g stroke="#94A3B8" stroke-width="2" stroke-linecap="round" opacity="0.8">
+    <line x1="130" y1="110" x2="104" y2="92" />
+    <line x1="130" y1="110" x2="103" y2="120" />
+    <line x1="130" y1="110" x2="115" y2="136" />
+    <line x1="130" y1="110" x2="156" y2="92" />
+    <line x1="130" y1="110" x2="157" y2="120" />
+    <line x1="130" y1="110" x2="145" y2="136" />
+  </g>
+
+  <!-- Glowing Cortical Nodes -->
+  <circle cx="104" cy="92" r="4.2" fill="#FF4DA6" />
+  <circle cx="103" cy="120" r="4.2" fill="#C084FC" />
+  <circle cx="115" cy="136" r="3.8" fill="#FBBF24" />
+  <circle cx="156" cy="92" r="4.2" fill="#00F5D4" />
+  <circle cx="157" cy="120" r="4.2" fill="#38BDF8" />
+  <circle cx="145" cy="136" r="3.8" fill="#FBBF24" />
+
+  <!-- Central Core Node -->
+  <circle cx="130" cy="110" r="7" fill="#FFFFFF" stroke="#FBBF24" stroke-width="2.5" />
+
+  <!-- Right Side Wordmark & Subtitle -->
+  <text
+    x="236"
+    y="102"
+    fill="url(#titleGrad)"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="56"
+    font-weight="800"
+    letter-spacing="-1.5"
+  >
+    neurofind
+  </text>
+
+  <text
+    x="238"
+    y="132"
+    fill="#CBD5E1"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="15.5"
+    font-weight="500"
+  >
+    Cross-Archive Neurodata Discovery · Ontologies · Selective Pull
+  </text>
+
+  <!-- Archive & Feature Pills -->
+  <rect x="238" y="150" width="124" height="28" rx="14" fill="#2A0F2E" stroke="#FF2E93" stroke-width="1.4" />
+  <text
+    x="300"
+    y="169"
+    text-anchor="middle"
+    fill="#FBCFE8"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    font-size="12.5"
+    font-weight="700"
+  >
+    DANDI · NWB
+  </text>
+
+  <rect x="372" y="150" width="152" height="28" rx="14" fill="#062834" stroke="#00F5D4" stroke-width="1.4" />
+  <text
+    x="448"
+    y="169"
+    text-anchor="middle"
+    fill="#A7F3D0"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    font-size="12.5"
+    font-weight="700"
+  >
+    OpenNeuro · BIDS
+  </text>
+
+  <rect x="534" y="150" width="144" height="28" rx="14" fill="#271E08" stroke="#FBBF24" stroke-width="1.4" />
+  <text
+    x="606"
+    y="169"
+    text-anchor="middle"
+    fill="#FDE68A"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+    font-size="12.5"
+    font-weight="700"
+  >
+    Europe PMC · FAIR
+  </text>
+</svg>

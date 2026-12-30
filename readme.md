@@ -45,16 +45,34 @@
 
 ## Installation
 
-> **Note:** `fastembed` (`onnxruntime`) currently provides prebuilt wheels for **Python 3.10–3.14**. If your system defaults to Python 3.15+, create your virtual environment with Python 3.12 or 3.13 (`py -3.12 -m venv .venv` on Windows).
+> **Note:** `fastembed` (`onnxruntime`) currently provides prebuilt wheels for **Python 3.10–3.14**. If your system defaults to Python 3.15+, install with Python 3.12 or 3.13 (`py -3.12` on Windows).
 
-### 1. Clone the Repository
+### Direct Install (PyPI)
 
 ```bash
-git clone https://github.com/<your-username>/neurofind.git
+pip install neurofind
+```
+
+Or run/install isolated without managing a virtual environment:
+
+```bash
+# Using pipx
+pipx install neurofind
+
+# Using uv
+uv tool install neurofind
+```
+
+### Install from Source (Development)
+
+#### 1. Clone the Repository
+
+```bash
+git clone https://github.com/odulabs/neurofind.git
 cd neurofind
 ```
 
-### 2. Create & Activate Virtual Environment
+#### 2. Create & Activate Virtual Environment
 
 **Windows (PowerShell):**
 
@@ -70,7 +88,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install & Verify Tests
+#### 3. Install & Verify Tests
 
 ```bash
 python -m pip install --upgrade pip

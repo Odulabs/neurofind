@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="neurofind hero banner" width="760" />
+  <img src="https://raw.githubusercontent.com/odulabs/neurofind/main/assets/logo.svg" alt="neurofind hero banner" width="760" />
 </p>
 
 <p align="center">
